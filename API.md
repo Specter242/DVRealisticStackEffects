@@ -41,6 +41,7 @@ chimney dimensions from code.
 | Drive the plume from your mod's own fire instead of the stock firebox | `StackSources.Register` | `ApiVersion` 1 (Realistic Stack Effects 1.0.0) |
 | Add named steam vents around the engine (a booster's exhaust, an injector's overflow) | `StackSources.EngineSteam` | `ApiVersion` 2 (1.1.0) |
 | Give chimney dimensions from code, without needing Realistic Firing | `StackSources.RegisterGeometry` | `ApiVersion` 3 (1.3.0) |
+| Place a double stack's chimneys where the model has one smoke emitter | `StackGeometry.Emitters` | `ApiVersion` 4 (1.4.0) |
 
 If none of these applies, you need nothing from this guide.
 
@@ -294,6 +295,14 @@ public static void RegisterGeometry(string modId, Func<TrainCar, StackGeometry?>
 | `LipHeight` | Height of the stack's lip above the smoke emitter, along the stack's axis | 0 to 3 |
 | `BoreRadius` | Inside radius of the chimney at the lip | 0.08 to 0.5 |
 | `OutsideRadius` | Outside radius of the chimney at the lip | 0.1 to 0.5 |
+| `Emitters` (version 4) | Where each stack's smoke leaves, in the car's own frame, for an engine whose model has one smoke emitter on two or more stacks | 2 to 4 points, each within 20 m of the car's middle |
+
+An engine whose model puts its own set of smoke systems on each stack, as the
+FEF-3's does, gets a plume on each stack without any of this: the stacks are
+found by where the systems emit, and each takes an equal share of the
+exhaust. Set `Emitters` only for a double stack the model shows with one
+emitter, and only when `ApiVersion` is 4 or more, in its own `NoInlining`
+method, as with the other fields added later.
 
 ```csharp
 using System.Runtime.CompilerServices;

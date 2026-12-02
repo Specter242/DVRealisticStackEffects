@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 (2026-12-02)
+
+- **Double stacks:** the FEF-3 and the S484-840 smoke from both chimneys.
+  Locomotive makers can place a double stack's chimneys where the model has
+  one smoke emitter (API version 4; see API.md).
+- Smoke gathers under a roundhouse's roof and spreads out beneath it.
+
 ## 1.3.2 (2026-11-27)
 
 - Smoother frame times: less memory churned every frame.

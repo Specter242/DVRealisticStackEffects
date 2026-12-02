@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.4.0** (2026-12-02): smoke from both of a double stack's chimneys (the FEF-3 and the S484-840), smoke held under roundhouse roofs, and API version 4, with which a locomotive maker can place a double stack's chimneys. An automated run in a clone of the game ran an earlier build of the two stacks (job 3580). Not run in game before packaging: this exact zip, this mod alone, VR, and multiplayer.
+
 **1.3.2** (2026-11-27): less memory allocated every frame by the plume's weather and the steam around the engine, for smoother frame times. The owner played private builds of this code with Realistic Firing on his desktop (1.26.0.1029 to 1.26.0.1042). Not run in game: this exact zip, VR, and multiplayer.
 
 **1.3.1** (2026-11-21): smoke and steam no longer hang still in the air after a boiler explosion; what was in the air drifts off and fades. Checked in a clone of the game on a test build beside Realistic Firing (job 3186). Not run in game: this exact zip, VR, and multiplayer.
