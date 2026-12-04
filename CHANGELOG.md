@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 (2026-12-03)
+
+- **A new stack look:** the smoke leaves the chimney as a full, rolling
+  column that swells with each beat and holds together behind a moving
+  train; coal smoke billows as the steam does.
+- The weather's wind no longer blows smoke or steam about inside tunnels,
+  and smoke no longer rises through a tunnel's roof.
+
 ## 1.4.0 (2026-12-02)
 
 - **Double stacks:** the FEF-3 and the S484-840 smoke from both chimneys.
