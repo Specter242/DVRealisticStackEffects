@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.2 (2026-12-05)
+
+- Fixed the stack smoke not showing on some custom locomotives, such as
+  the BR95.
+
 ## 1.5.1 (2026-12-04)
 
 - The stack smoke costs less to draw, for higher frame rates with the same
