@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.3 (2026-12-07)
+
+- When a smoky fire is worked hard, the stack shows white steam beside
+  its dark smoke before they mix.
+- The heat shimmer over the stack is a little stronger, and it stays with
+  a light haze or a steamy stack; only thick, billowing smoke hides it.
+
 ## 1.5.2 (2026-12-05)
 
 - Fixed the stack smoke not showing on some custom locomotives, such as
