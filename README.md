@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.5.5** (2026-12-10): the stack smoke costs much less to draw on the graphics card with the same look; it fades out more smoothly and a thin plume's last haze clears a little sooner; plumes out of view cost less; the smoke works in single-pass VR; and two patches no longer fail under Harmony 2.4.3. The owner played the new smoke drawing in test builds, and benchmarks on two graphics cards checked it against the old. Not run before packaging: VR, and this exact zip.
+
 **1.5.3** (2026-12-07): white steam beside dark smoke when a smoky fire is worked hard, and a stronger heat shimmer that a light haze or a steamy stack no longer hides. The owner played the plume colors and the stronger shimmer in a test build with Realistic Firing; automated runs in clones of the game captured the shimmer's new hiding against that build. Not run before packaging: VR, multiplayer, and this exact zip.
 
 **1.5.2** (2026-12-05): the stack smoke shows again on custom locomotives whose maker scaled the stock smoke holder to nothing, such as the BR95. Automated runs in clones of the game with the BR95 1.0.0 (job 4069): on 1.30.1 its stack drew no smoke, the custom effects being made at the scale of the stock smoke holder its maker set to nothing; with the fix, Realistic Firing and Stack Effects alone each drew the full column, standing and working at 15 km/h. Not run before packaging: VR, multiplayer, and this exact zip.

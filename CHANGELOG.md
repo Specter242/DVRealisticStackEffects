@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.5 (2026-12-10)
+
+- The stack smoke costs much less to draw on the graphics card, for
+  higher frame rates with the same look.
+- Stack smoke fades out more smoothly, and a thin plume's last haze
+  clears a little sooner.
+- Plumes out of view cost less, for a slightly higher frame rate.
+- Fixed the stack smoke in single-pass VR.
+- Fixed two patches failing to load with Harmony 2.4.3.
+
 ## 1.5.3 (2026-12-07)
 
 - When a smoky fire is worked hard, the stack shows white steam beside
