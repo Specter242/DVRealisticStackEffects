@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.6 (2026-12-12)
+
+- Rearranged S282: the stack chuffs for every set of drivers on the
+  articulated, duplex, and triplex engines, not only the main one.
+
 ## 1.5.5 (2026-12-10)
 
 - The stack smoke costs much less to draw on the graphics card, for

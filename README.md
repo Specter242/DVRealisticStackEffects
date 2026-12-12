@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.5.6** (2026-12-12): the stack chuffs for every set of drivers on Rearranged S282's articulated, duplex and triplex engines, not only the main one. Automated runs in clones of the game turned each engine of three arrangements and counted the stack's beats on 1.5.5 and with the fix. Not run before packaging: an engine under steam, VR, multiplayer, and this exact zip.
+
 **1.5.5** (2026-12-10): the stack smoke costs much less to draw on the graphics card with the same look; it fades out more smoothly and a thin plume's last haze clears a little sooner; plumes out of view cost less; the smoke works in single-pass VR; and two patches no longer fail under Harmony 2.4.3. The owner played the new smoke drawing in test builds, and benchmarks on two graphics cards checked it against the old. Not run before packaging: VR, and this exact zip.
 
 **1.5.3** (2026-12-07): white steam beside dark smoke when a smoky fire is worked hard, and a stronger heat shimmer that a light haze or a steamy stack no longer hides. The owner played the plume colors and the stronger shimmer in a test build with Realistic Firing; automated runs in clones of the game captured the shimmer's new hiding against that build. Not run before packaging: VR, multiplayer, and this exact zip.
@@ -97,11 +99,14 @@ Firing draws the smoke as before, until it is updated.
 
 Each setting's details show when you point at its **?**.
 
-- **Smoke quality**, for a slower graphics card: Medium draws the smoke
-  at half resolution, Low with half as many puffs besides (in VR, or with
-  forward rendering, half and a quarter as many puffs instead). Auto
-  draws at High and lowers the quality only while the game runs under 45
-  frames a second with smoke in the air and the lower quality helps.
+- **Smoke quality** changes live. High keeps full detail. At 1080p and
+  1440p, Medium uses half as many smoke particles and Low uses a quarter.
+  At 8 million pixels or more (about 4K), both can draw at half resolution.
+  When they do, Medium keeps all the particles and Low keeps half. VR and
+  forward rendering always use the full-resolution settings. **Auto** starts
+  at High and lowers the quality only while the game runs under 45 frames a
+  second with smoke in the air and the lower quality helps. It raises the
+  quality again when the frame rate recovers.
 - **Season** for the steam's air, when DV Seasons isn't running.
 - **Steam visibility** (0.5×–2.0×, default 1.0×): scales how strongly the
   chimney's exhaust steam shows in the air, live; 1.0× follows the
