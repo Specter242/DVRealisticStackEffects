@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.7 (2026-12-16)
+
+- The exhaust starts lower in short chimneys, so the plume leaves the
+  stack.
+
 ## 1.5.6 (2026-12-12)
 
 - Rearranged S282: the stack chuffs for every set of drivers on the

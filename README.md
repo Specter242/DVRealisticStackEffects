@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.5.7** (2026-12-16): the exhaust starts lower in short chimneys, so the plume leaves the stack. Automated runs in clones of the game pictured the plume leaving the S282's stack in three firing states, and counted the stack's beats from each engine of three Rearranged S282 arrangements. Not run before packaging: VR, multiplayer, and this exact zip.
+
 **1.5.6** (2026-12-12): the stack chuffs for every set of drivers on Rearranged S282's articulated, duplex and triplex engines, not only the main one. Automated runs in clones of the game turned each engine of three arrangements and counted the stack's beats on 1.5.5 and with the fix. Not run before packaging: an engine under steam, VR, multiplayer, and this exact zip.
 
 **1.5.5** (2026-12-10): the stack smoke costs much less to draw on the graphics card with the same look; it fades out more smoothly and a thin plume's last haze clears a little sooner; plumes out of view cost less; the smoke works in single-pass VR; and two patches no longer fail under Harmony 2.4.3. The owner played the new smoke drawing in test builds, and benchmarks on two graphics cards checked it against the old. Not run before packaging: VR, and this exact zip.
