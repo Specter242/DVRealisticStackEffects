@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.8 (2026-12-23)
+
+- Light smoke and dynamo steam trail downwind. Small valve leaks form a continuous wisp.
+- Smoke fades into valley fog with distance.
+- Cylinder steam follows the active wheel arrangement when you change a Rearranged S282 layout.
+
 ## 1.5.7 (2026-12-16)
 
 - The exhaust starts lower in short chimneys, so the plume leaves the
