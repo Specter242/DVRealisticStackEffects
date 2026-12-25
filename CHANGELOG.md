@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.9 (2026-12-24)
+
+- Less stutter from smoke and steam, most of all with several steam engines about.
+
 ## 1.5.8 (2026-12-23)
 
 - Light smoke and dynamo steam trail downwind. Small valve leaks form a continuous wisp.
