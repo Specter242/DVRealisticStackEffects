@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0 (2026-12-31)
+
+- Nearby yard lights and the glow from an open fire door light the underside of the smoke at night. You can turn this off in settings.
+
 ## 1.5.9 (2026-12-24)
 
 - Less stutter from smoke and steam, most of all with several steam engines about.

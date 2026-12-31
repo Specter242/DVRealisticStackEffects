@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.6.0** (2026-12-31) adds nighttime lighting to smoke. If you use Realistic Firing, update it to 1.38.0 too. Isolated game tests covered both smoke renderers, yard lamps, the fire door and the lighting switch. At packaging time the final build had not been tested in multiplayer or VR.
+
 **1.5.9** (2026-12-24) reduces stutter from smoke and steam. The final package has not had a headset or live two-player session.
 
 **1.5.8** (2026-12-23) improves wind drift, small steam leaks and smoke in fog. Isolated game runs checked fog and cylinder steam after layout changes. The final package has not had a headset or live two-player session.
@@ -122,6 +124,9 @@ Each setting's details show when you point at its **?**.
   weather's wind drifts the plume, live; 1.0× is normal, 0× is still air.
 - **Heat shimmer**: shimmer above a clean stack, toggled live (needs
   custom smoke effects).
+- **Firebox and yard lighting on smoke** lets nearby lamps and the open
+  fire door light the underside of the plume from dusk to dawn. It starts
+  on and can be switched off while playing. Requires custom smoke effects.
 - **Steam around the engine** (restart required): off, the game's own
   puffs stay.
 - **Custom smoke effects** (restart required): off, the plume drives the
