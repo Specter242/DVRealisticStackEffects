@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.1 (2026-12-31)
+
+- Smoke and steam follow Murphy Branch tunnel arches and stay under roundhouse roofs.
+- Steam flows around the boiler and cab of the S282 and S060.
+
 ## 1.6.0 (2026-12-31)
 
 - Nearby yard lights and the glow from an open fire door light the underside of the smoke at night. You can turn this off in settings.

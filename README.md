@@ -1,5 +1,7 @@
 # Realistic Stack Effects for Derail Valley
 
+**1.6.1** (2026-12-31) keeps smoke under Murphy Branch roofs and directs vent steam around the S282 and S060. If you use Realistic Firing, update it to 1.38.1 too. In-game tests covered the Alarka Branch tunnel, Bryson roundhouse and both stock engines in several winds. Multiplayer, VR and modified cab layouts were not tested in game for this update.
+
 **1.6.0** (2026-12-31) adds nighttime lighting to smoke. If you use Realistic Firing, update it to 1.38.0 too. Isolated game tests covered both smoke renderers, yard lamps, the fire door and the lighting switch. At packaging time the final build had not been tested in multiplayer or VR.
 
 **1.5.9** (2026-12-24) reduces stutter from smoke and steam. The final package has not had a headset or live two-player session.
